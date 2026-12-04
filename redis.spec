@@ -42,7 +42,7 @@
 %bcond_with tests
 
 Name:              redis
-Version:           8.12.0
+Version:           8.12.1
 # Upstream writes pre-releases as 8.12-rc3.
 %global upstream_ver %(echo %{version} | tr '~' '-')
 Release:           1%{?dist}
@@ -547,5 +547,5 @@ install -pDm 0644 macros.redis %{buildroot}%{_rpmmacrodir}/macros.%{name}
 
 
 %changelog
-* Mon Nov 23 2026 Angel Yanev <angel.yanev@redis.com> - 8.12.0-1
+* Fri Dec 04 2026 Angel Yanev <angel.yanev@redis.com> - 8.12.1-1
 - Initial package
